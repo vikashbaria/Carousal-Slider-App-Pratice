@@ -6,7 +6,6 @@ A Flutter application demonstrating the implementation of a beautiful image caro
 
 ### Application Screenshot
 
-> Replace the image below with your actual screenshot.
 
 ![App Screenshot](App_image.jpg)
 
